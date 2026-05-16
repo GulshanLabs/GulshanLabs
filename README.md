@@ -1,7 +1,7 @@
 # Hi, I'm Gulshan Yadav 👋
 ### Fractional CTO & Strategic Technical Partner
 
-I architect and deploy complete, high-integrity technology ecosystems—bridging the gap between physical, life-critical hardware constraints and hyper-scale cloud environments. With over 19 years of professional experience transforming Automotive, EV Charging, Medical Devices, Agriculture, and Industrial IoT products, I help businesses solve complex scaling bottlenecks from the edge to the cloud.
+I architect and deploy complete, high-integrity technology ecosystems—bridging the gap between physical, life-critical hardware constraints and hyper-scale cloud environments. With over 2 decades of professional experience transforming Automotive, EV Charging, Medical Devices, Agriculture, and Industrial IoT products, I help businesses solve complex scaling bottlenecks from the edge to the cloud.
 
 Currently, I lead the technology strategy and platform architecture for one of the industry's largest Connected Mobility ecosystems. **GulshanLabs** serves as my personal R&D hub for engineering optimized, open-source tools, developer utilities, and architectural blueprints for the global engineering community.
 
