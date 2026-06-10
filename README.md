@@ -36,11 +36,4 @@ Currently, I lead the technology strategy and platform architecture for one of t
 > 💡 **Core Mindset:** At every single step of the engineering lifecycle, ask: *What am I assuming that might be wrong?*
 
 ---
-
-## ⚡ The 48-Hour Execution Rule
-Every framework, utility, or proof-of-concept built in this organization follows a strict constraint: **Think deeply, then DO.** No concept takes more than 48 hours to transition from initial architectural design to functional, deployable code.
-
-- 🛠️ **Current Public Release:** [Spext](https://github.com/GulshanLabs/Spext) — A lightweight, high-performance Speech-to-Text utility engineered for automated data workflows.
-
----
 💼 [Connect on LinkedIn](https://www.linkedin.com/gulshanyadav)
