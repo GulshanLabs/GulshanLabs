@@ -1,4 +1,4 @@
-# Hi, I'm Gulshan Yadav 👋
+
 ### Strategic Technical Partner
 
 I architect and deploy complete, high-integrity technology ecosystems—bridging the gap between physical, life-critical hardware constraints and hyper-scale cloud environments. With over 2 decades of professional experience transforming Automotive, EV Charging, Medical Devices, Agriculture, and Industrial IoT products, I help businesses solve complex scaling bottlenecks from the edge to the cloud.
@@ -23,7 +23,7 @@ I architect and deploy complete, high-integrity technology ecosystems—bridging
 
 ---
 
-## 🚀 Architectural Pillars at GulshanLabs
+## 🚀 Architectural Pillars
 
 | Pillar | Focus Area | Core Engineering Philosophy |
 | :--- | :--- | :--- |
@@ -34,4 +34,3 @@ I architect and deploy complete, high-integrity technology ecosystems—bridging
 > 💡 **Core Mindset:** At every single step of the engineering lifecycle, ask: *What am I assuming that might be wrong?*
 
 ---
-💼 [Connect on LinkedIn](https://www.linkedin.com/gulshanyadav)
